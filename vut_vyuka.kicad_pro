@@ -60,16 +60,22 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.15,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.2,
+          "thermal_relief_spoke_width": 0.25
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,12 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.5,
+        0.8
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +241,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -260,7 +280,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|1168400|2044700|226f004c-0fec-4589-89c3-e99eb4d47014|00000000-0000-0000-0000-000000000000|/b269ca40-0196-494d-a4ea-03cf538c4a29|/b269ca40-0196-494d-a4ea-03cf538c4a29|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|2222500|1943100|721b85ed-28c0-4f12-a1e4-593d97a06217|00000000-0000-0000-0000-000000000000|/b269ca40-0196-494d-a4ea-03cf538c4a29|/b269ca40-0196-494d-a4ea-03cf538c4a29|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|3441700|2590800|0b28d01b-5eea-49f3-a873-c5d272e2e652|00000000-0000-0000-0000-000000000000|/b269ca40-0196-494d-a4ea-03cf538c4a29|/b269ca40-0196-494d-a4ea-03cf538c4a29|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -443,7 +476,7 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
@@ -673,7 +706,7 @@
         "uuid": "b269ca40-0196-494d-a4ea-03cf538c4a29"
       }
     ],
-    "used_designators": "J1-3,IC1-3,R1-25,U1-3,D1-6,#PWR1-86,C1-30,JP1-2,SW1,TP1-2",
+    "used_designators": "J1-3,IC1-3,R1-26,U1-3,D1-7,#PWR1-87,C1-30,JP1-2,SW1,TP1-2",
     "variants": []
   },
   "sheets": [
